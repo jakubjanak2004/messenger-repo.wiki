@@ -1,1 +1,1 @@
-text here
+If you dont have an account you cannot access the application. You have to create one. You can create the account true the signup page.
