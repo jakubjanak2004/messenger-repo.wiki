@@ -1,1 +1,1 @@
-# Messenger Application created by Jakub Janák
+Messenger Application created by Jakub Janák
